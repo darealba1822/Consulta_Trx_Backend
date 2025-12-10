@@ -1,0 +1,11 @@
+# Ignorar la carpeta de dependencias grandes
+node_modules/
+
+# Ignorar archivos de credenciales y configuración
+.env
+
+# Ignorar archivos de registro de PM2
+*.log
+
+# Ignorar archivos específicos de VS Code
+.vscode/
